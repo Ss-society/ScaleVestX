@@ -1,0 +1,403 @@
+{
+  "nav.about": "Hakkımızda",
+  "nav.features": "Özellikler",
+  "nav.how": "Nasıl Çalışır",
+  "nav.consultants": "Danışmanlar",
+  "nav.pricing": "Fiyatlandırma",
+  "nav.matchscore": "MatchScore™",
+  "nav.career": "Kariyer",
+  "nav.blog": "Blog",
+  "nav.campus": "Kampüs Elçiliği",
+
+  "auth.login": "Giriş Yap",
+  "auth.register": "Kayıt Ol",
+
+  "home.hero.badge": "Deterministik & Açıklanabilir Karar Altyapısı",
+  "home.hero.titlePrefix": "Yatırım Kararlarını",
+  "home.hero.titleEmphasis": "Mühendislik ile",
+  "home.hero.titleSuffix": "Güçlendiren Platform",
+  "home.hero.subtitle": "ScaleVestX, girişimci–yatırımcı eşleşmesini çok faktörlü deterministik skor modeli, risk katmanı ve yatırımcıya görünür güven seviyesi ile yeniden tanımlar. Kararları sezgiden çıkarır, ölçülebilir ve denetlenebilir hale getirir.",
+  "home.hero.ctaPrimary": "Altyapıyı Keşfedin",
+  "home.hero.ctaSecondary": "Nasıl Çalıştığını Görün",
+  "home.hero.roleEntrepreneur": "Girişimci Olarak Devam Et",
+  "home.hero.roleInvestor": "Yatırımcı Olarak Devam Et",
+  "home.hero.statUsers": "Aktif Kullanıcı",
+  "home.hero.statMatches": "Eşleşme",
+  "home.hero.statFunding": "Dealflow Hacmi",
+  "home.hero.imageAlt": "ScaleVestX - Girişimci ve Yatırımcı İşbirliği",
+
+  "home.hero.stats.1.value": "2026",
+  "home.hero.stats.1.label": "Kuruluş Yılı",
+  "home.hero.stats.2.value": "Private Beta",
+  "home.hero.stats.2.label": "Platform Durumu",
+  "home.hero.stats.3.value": "Pilot Onboarding",
+  "home.hero.stats.3.label": "Kullanıcı Alımı",
+  "home.hero.stats.4.value": "Decision Engine v1",
+  "home.hero.stats.4.label": "Çekirdek Motor",
+
+  "home.about.headerTitle": "Yatırım Kararları İçin Yeni Standart",
+  "home.about.headerSubtitle": "ScaleVestX, eşleşmeden fazlasını sunar: deterministik skor, risk kalibrasyonu ve yatırımcıya görünür güven seviyesi ile karar kalitesini artıran bir sinyal ve güven altyapısı.",
+
+  "home.about.stats.founders": "Platform Durumu",
+  "home.about.stats.investors": "Erişim Modeli",
+  "home.about.stats.funding": "Dealflow Durumu",
+  "home.about.stats.success": "Sürüm",
+
+  "home.about.storyTitle": "Hikayemiz",
+  "home.about.storyP1": "2025 yılında kurulan ScaleVestX, girişim ekosistemindeki en kritik probleme odaklanmak için hayata geçirildi: güvenilir sinyal ile doğru eşleşmeyi sağlamak.",
+  "home.about.storyP2": "Geleneksel yöntemlerde yatırım süreçleri çoğu zaman sezgiye ve parçalı bilgiye dayanır. ScaleVestX, çok faktörlü deterministik model ve risk kalibrasyonu ile bu süreci veri temelli hale getirir.",
+  "home.about.storyP3": "Bugün ScaleVestX, yatırım kararlarını destekleyen şeffaf ve denetlenebilir bir karar motoru olarak konumlanır.",
+
+  "home.about.imageAlt": "Ekip işbirliği",
+
+  "home.about.missionTitle": "Misyonumuz",
+  "home.about.missionBody": "Girişimci ve yatırımcı arasında adil, şeffaf ve veri temelli eşleşme sağlayarak yatırım karar kalitesini artırmak. Karar süreçlerini deterministik mantık, risk görünürlüğü ve açıklanabilir skor yapısı ile desteklemek.",
+
+  "home.about.visionTitle": "Vizyonumuz",
+  "home.about.visionBody": "Küresel yatırım ekosisteminde güven ve sinyal üreten referans bir karar altyapısı olmak. Yatırım süreçlerini sezgiden çıkarıp ölçülebilir, tutarlı ve denetlenebilir sistemlere dönüştürmek.",
+
+  "home.about.valuesTitle": "Değerlerimiz",
+  "home.about.valuesSubtitle": "Platformu inşa ederken ve ekosistemi büyütürken rehberimiz olan temel ilkeler.",
+
+  "home.about.values.match.title": "Deterministik Mantık",
+  "home.about.values.match.desc": "Aynı veri, aynı skor. Kara kutu yok.",
+
+  "home.about.values.trust.title": "Şeffaf Güven",
+  "home.about.values.trust.desc": "Risk katmanı ve yatırımcıya görünür güven seviyesi.",
+
+  "home.about.values.speed.title": "Sinyal Önceliği",
+  "home.about.values.speed.desc": "Gürültü yerine ölçülebilir yatırım sinyali.",
+
+  "home.about.values.community.title": "Adil Erişim",
+  "home.about.values.community.desc": "Veriye dayalı, eşitlikçi eşleşme modeli.",
+
+  "home.features.title": "Platform Özellikleri",
+  "home.features.subtitle": "ScaleVestX, eşleşmeden fazlasını sunar: veri, risk ve güven kalibrasyonu.",
+
+  "home.features.items.ai.title": "Çok Faktörlü Skor Modeli",
+  "home.features.items.ai.desc": "MatchScore™, R,T,S,F,A,D bileşenlerinden oluşan deterministik bir çekirdek skor üretir.",
+
+  "home.features.items.targeted.title": "Risk Kalibrasyonu",
+  "home.features.items.targeted.desc": "Skorlar, risk ve tutarlılık katmanlarıyla dengelenir (RiskGate).",
+
+  "home.features.items.secure.title": "Denetlenebilir Mantık",
+  "home.features.items.secure.desc": "Kara kutu değil; açıklanabilir ve izlenebilir karar yapısı.",
+
+  "home.features.items.fast.title": "Yatırımcıya Görünür Confidence",
+  "home.features.items.fast.desc": "Her karar çıktısı, güven seviyesi (confidence) ile birlikte sunulur.",
+
+  "home.features.items.network.title": "Sinyal Öncelikli Sıralama",
+  "home.features.items.network.desc": "MatchScore + Heat + Risk katmanı ile sıralama yaklaşımı.",
+
+  "home.features.items.insights.title": "Veri Odaklı İçgörüler",
+  "home.features.items.insights.desc": "Yatırım değerlendirmesini destekleyen özetler, sinyaller ve raporlar.",
+
+  "home.how.title": "Nasıl Çalışır?",
+  "home.how.subtitle": "4 basit adımda doğru yatırımcı veya girişimle buluşun",
+
+  "home.how.steps.1.title": "Kayıt Olun",
+  "home.how.steps.1.desc": "Girişimci veya yatırımcı profilinizi oluşturun. Temel bilgileri paylaşın.",
+
+  "home.how.steps.2.title": "Skor & Risk Analizi",
+  "home.how.steps.2.desc": "Profil verileri çok faktörlü model ile değerlendirilir; risk kalibrasyonu ve confidence katmanı uygulanır.",
+
+  "home.how.steps.3.title": "Bağlantı Kurun",
+  "home.how.steps.3.desc": "İlgilendiğiniz profillerle iletişime geçin, görüşme talepleri gönderin.",
+
+  "home.how.steps.4.title": "Süreci İlerletin",
+  "home.how.steps.4.desc": "Uygun eşleşmelerle görüşmeleri başlatın ve süreci planlı şekilde yönetin.",
+
+  "home.advisors.badge": "Uzman Danışmanlar",
+  "home.advisors.title": "Deneyimli Danışmanlardan Destek Alın",
+  "home.advisors.subtitle": "Girişiminizi veya yatırım sürecinizi hızlandırmak için uzmanlarla çalışın",
+  "home.advisors.premium": "Premium",
+  "home.advisors.verified": "Doğrulanmış",
+  "home.advisors.experienceSuffix": "deneyim",
+  "home.advisors.expertiseLabel": "Uzmanlık:",
+  "home.advisors.perHour": "saat başı",
+  "home.advisors.viewProfile": "Profili İncele",
+  "home.advisors.becomeAdvisor": "Siz de Danışman Olun",
+
+  "home.testimonials.title": "Sonuçlar ve Geri Bildirimler",
+  "home.testimonials.subtitle": "Pilot kullanım ve geri bildirimlerle modeli sürekli iyileştiriyoruz",
+  "home.testimonials.imageAlt": "ScaleVestX - Profesyonel ekip işbirliği",
+  "home.testimonials.highlightTitle": "Sinyal Kalitesi Odaklı Yaklaşım",
+  "home.testimonials.highlightBody": "Önceliğimiz; şeffaf, açıklanabilir ve denetlenebilir sinyallerle karar kalitesini artırmak. Pilot çalışmalardan öğreniyor, modeli sürekli geliştiriyoruz.",
+  "home.testimonials.metric1": "Memnuniyet",
+  "home.testimonials.metric2": "Eşleşme Hızı",
+
+  "home.cta.title": "Bugün Başlayın",
+  "home.cta.subtitle": "ScaleVestX’e katılın; eşleşmeleri veri, risk ve güven katmanlarıyla daha net yönetin.",
+  "home.cta.emailPlaceholder": "E-posta adresiniz",
+  "home.cta.button": "Ücretsiz Başla",
+  "home.cta.footnote": "• Private Beta • İstediğiniz zaman iptal edin",
+
+  "footer.brand.tagline": "Yatırım Sinyali & Güven Altyapısı",
+
+  "footer.platform.title": "Platform",
+  "footer.platform.features": "Özellikler",
+  "footer.platform.how": "Nasıl Çalışır",
+  "footer.platform.advisors": "Danışmanlar",
+  "footer.platform.pricing": "Fiyatlandırma",
+  "footer.platform.becomeAdvisor": "Danışman Ol",
+
+  "footer.company.title": "Şirket",
+  "footer.company.team": "Ekip",
+  "footer.company.career": "Kariyer",
+  "footer.company.campus": "Kampüs Elçiliği",
+  "footer.company.blog": "Blog",
+  "footer.company.press": "Basın Kiti",
+
+  "footer.contact.title": "İletişim",
+  "footer.contact.email": "info@scalevestx.com",
+  "footer.contact.phone": "+90 541 519 27 21",
+  "footer.contact.location": "Boğazlıyan, Yozgat, Türkiye",
+
+  "footer.bottom.copyright": "© {{year}} ScaleVestX. Tüm hakları saklıdır.",
+  "footer.bottom.privacy": "Gizlilik Politikası",
+  "footer.bottom.terms": "Kullanım Koşulları",
+  "footer.bottom.cookies": "Çerez Politikası",
+
+  "pricing.badgeHeader": "ScaleVestX Fiyatlandırma",
+  "pricing.title": "Size Uygun Planı Seçin",
+  "pricing.subtitle": "İhtiyaçlarınıza göre tasarlanmış esnek fiyatlandırma seçenekleri",
+
+  "pricing.pills.transparent": "Şeffaf",
+  "pricing.pills.secure": "Güvenli",
+  "pricing.pills.xai": "XAI destekli",
+  "pricing.pills.xai": "XAI destekli",
+
+  "pricing.audience.entrepreneurs": "Girişimciler",
+  "pricing.audience.investors": "Yatırımcılar",
+  "pricing.audience.advisors": "Danışmanlar",
+
+  "pricing.billing.monthly": "Aylık",
+  "pricing.billing.yearly": "Yıllık",
+  "pricing.save20": "SAVE 20%",
+  "pricing.discount.twoMonthsFree": "2 Ay Bedava",
+
+  "pricing.period.month": "ay",
+  "pricing.period.year": "yıl",
+
+  "pricing.custom": "Özel",
+  "pricing.customPrice": "Özel Fiyat",
+
+  "pricing.popular": "En Popüler",
+
+  "pricing.badge.priority": "Öncelikli",
+  "pricing.badge.standard": "Standart",
+  "pricing.badge.secure": "Güvenli Ödeme",
+  "pricing.badge.cancel": "İstediğin an iptal",
+
+  "pricing.cta.startFree": "Ücretsiz Başla",
+  "pricing.cta.startNow": "Hemen Başla",
+  "pricing.cta.contact": "İletişime Geçin",
+
+  "pricing.entrepreneur.plans.starter.name": "Başlangıç",
+  "pricing.entrepreneur.plans.starter.desc": "Platformu keşfetmek için ideal",
+  "pricing.entrepreneur.plans.growth.name": "Büyüme",
+  "pricing.entrepreneur.plans.growth.desc": "Aktif girişimciler için",
+  "pricing.entrepreneur.plans.enterprise.name": "Kurumsal",
+  "pricing.entrepreneur.plans.enterprise.desc": "Büyük ekipler için",
+
+  "pricing.investor.plans.discovery.name": "Keşif",
+  "pricing.investor.plans.discovery.desc": "Yatırımcılar için giriş seviyesi",
+  "pricing.investor.plans.pro.name": "Profesyonel",
+  "pricing.investor.plans.pro.desc": "Aktif yatırımcılar için",
+  "pricing.investor.plans.fund.name": "Fon/VC",
+  "pricing.investor.plans.fund.desc": "Yatırım fonları için",
+
+  "pricing.advisor.plans.starter.name": "Başlangıç",
+  "pricing.advisor.plans.starter.desc": "Platforma giriş ve temel kullanım için",
+  "pricing.advisor.plans.expert.name": "Uzman",
+  "pricing.advisor.plans.expert.desc": "Aktif danışmanlar için gelişmiş operasyon paketi",
+  "pricing.advisor.plans.spotlight.name": "Vitrin",
+  "pricing.advisor.plans.spotlight.desc": "Ana sayfada görünürlük ve öne çıkmak isteyen danışmanlar için",
+
+  "pricing.features.e.matches5": "5 eşleşme görüntüleme",
+  "pricing.features.e.basicProfile": "Temel profil oluşturma",
+  "pricing.features.e.communityAccess": "Topluluk forumlarına erişim",
+  "pricing.features.e.emailSupport": "E-posta desteği",
+  "pricing.features.e.unlimitedMatches": "Sınırsız eşleşme görüntüleme",
+  "pricing.features.e.advancedProfile": "Gelişmiş profil özelleştirme",
+  "pricing.features.e.priorityMatching": "Öncelikli eşleşme",
+  "pricing.features.e.pitchDeckUpload": "Pitch deck yükleme",
+  "pricing.features.e.videoCalls": "Video görüşme entegrasyonu",
+  "pricing.features.e.analytics": "Detaylı analitik",
+  "pricing.features.e.prioritySupport": "7/24 öncelikli destek",
+  "pricing.features.e.allGrowth": "Tüm Büyüme özellikleri",
+  "pricing.features.e.multiUser": "Çoklu kullanıcı yönetimi",
+  "pricing.features.e.customMatching": "Özel eşleştirme algoritması",
+  "pricing.features.e.accountManager": "Adanmış hesap yöneticisi",
+  "pricing.features.e.customIntegrations": "Özel entegrasyonlar",
+  "pricing.features.e.trainingConsulting": "Eğitim ve danışmanlık",
+  "pricing.features.e.sla": "SLA garantisi",
+
+  "pricing.features.i.startups10": "10 girişim görüntüleme",
+  "pricing.features.i.basicFiltering": "Temel filtreleme",
+  "pricing.features.i.communityAccess": "Topluluk erişimi",
+  "pricing.features.i.emailSupport": "E-posta desteği",
+  "pricing.features.i.unlimitedAccess": "Sınırsız girişim erişimi",
+  "pricing.features.i.advancedSearch": "Gelişmiş filtreleme ve arama",
+  "pricing.features.i.aiRecommendations": "AI destekli öneriler",
+  "pricing.features.i.startupAnalytics": "Detaylı girişim analitiği",
+  "pricing.features.i.pitchAndFinancials": "Pitch deck ve finansal erişim",
+  "pricing.features.i.portfolioTools": "Portföy yönetim araçları",
+  "pricing.features.i.videoCalls": "Video görüşme entegrasyonu",
+  "pricing.features.i.prioritySupport": "7/24 öncelikli destek",
+  "pricing.features.i.allPro": "Tüm Profesyonel özellikleri",
+  "pricing.features.i.multiInvestor": "Çoklu yatırımcı hesabı",
+  "pricing.features.i.dealflow": "Deal flow yönetimi",
+  "pricing.features.i.reports": "Özel rapor ve analizler",
+  "pricing.features.i.apiAccess": "API erişimi",
+  "pricing.features.i.accountManager": "Adanmış hesap yöneticisi",
+  "pricing.features.i.dueDiligence": "Due diligence araçları",
+  "pricing.features.i.sla": "SLA garantisi",
+  "pricing.features.a.basicDashboard": "Temel danışman paneli",
+  "pricing.features.a.clientTracking": "Müşteri takibi",
+  "pricing.features.a.projectTracking": "Proje takibi",
+  "pricing.features.a.basicMessaging": "Temel mesajlaşma",
+  "pricing.features.a.basicProfile": "Temel profil görünürlüğü",
+  "pricing.features.a.allStarter": "Tüm Başlangıç özellikleri",
+  "pricing.features.a.advancedDashboard": "Gelişmiş danışman paneli",
+  "pricing.features.a.analytics": "Detaylı analiz ve performans görünümü",
+  "pricing.features.a.unlimitedClients": "10 müşteri kaydı",
+  "pricing.features.a.unlimitedProjects": "10 proje yönetimi",
+  "pricing.features.a.prioritySupport": "Öncelikli destek",
+  "pricing.features.a.allExpert": "Tüm Uzman özellikleri",
+  "pricing.features.a.homeListing": "Ana sayfada danışman listesinde görünürlük",
+  "pricing.features.a.featuredBadge": "Vitrin danışmanı rozeti",
+  "pricing.features.a.priorityPlacement": "Öncelikli sıralama / öne çıkma",
+  "pricing.features.a.profileBoost": "Profil görünürlüğü güçlendirme",
+  "pricing.features.a.premiumSupport": "Öncelikli premium destek",
+
+  "pricing.faq.title": "Sık Sorulan Sorular",
+  "pricing.faq.q1.title": "Ücretsiz plan ne kadar süre geçerli?",
+  "pricing.faq.q1.body": "Ücretsiz planımız Private Beta sürecinde kullanılabilir. Dilerseniz dilediğiniz zaman ücretli bir plana geçiş yapabilirsiniz.",
+  "pricing.faq.q2.title": "Planımı değiştirebilir miyim?",
+  "pricing.faq.q2.body": "Evet, dilediğiniz zaman planınızı yükseltebilir veya düşürebilirsiniz. Değişiklikler hemen yansır.",
+  "pricing.faq.q3.title": "İptal politikanız nedir?",
+  "pricing.faq.q3.body": "İstediğiniz zaman planınızı iptal edebilirsiniz. İptal sonrası mevcut dönem sonuna kadar hizmetiniz devam eder.",
+
+  "about.hero.title": "ScaleVestX Hakkında",
+  "about.hero.subtitle": "Yatırım kararlarını veri ve güven ile yeniden tanımlıyoruz",
+
+  "about.mvv.mission.title": "Misyonumuz",
+  "about.mvv.mission.body": "Girişimci ve yatırımcı arasında adil, şeffaf ve veri temelli eşleşme sağlayarak yatırım karar kalitesini artırmak.",
+
+  "about.mvv.vision.title": "Vizyonumuz",
+  "about.mvv.vision.body": "Küresel yatırım ekosisteminde güven ve sinyal üreten referans bir karar altyapısı olmak. Yatırım süreçlerini sezgiden çıkarıp ölçülebilir, tutarlı ve denetlenebilir sistemlere dönüştürmek.",
+
+  "about.mvv.values.title": "Değerlerimiz",
+  "about.mvv.values.body": "Şeffaflık, güven, adalet, inovasyon ve sürekli gelişim. Karar kalitesini merkeze alırız.",
+
+  "about.how.title": "Nasıl Çalışıyoruz?",
+  "about.how.imageAlt": "ScaleVestX - Startup Pitch Presentation",
+
+  "about.how.items.1.title": "Veri Odaklı Altyapı",
+  "about.how.items.1.desc": "Çok faktörlü sinyaller ve deterministik mantık ile ölçülebilir karar çıktıları üretiriz.",
+
+  "about.how.items.2.title": "Açıklanabilirlik (XAI)",
+  "about.how.items.2.desc": "Skorlar, nedenleri ve bileşen dağılımı ile şeffaf şekilde sunulur.",
+
+  "about.how.items.3.title": "Risk & Güven Kalibrasyonu",
+  "about.how.items.3.desc": "Risk katmanı ve confidence seviyesi ile çıktıları dengeleriz.",
+
+  "about.how.items.4.title": "Sürekli İyileştirme",
+  "about.how.items.4.desc": "Geri bildirimlerden öğrenir, sistemi düzenli olarak geliştiririz.",
+
+  "about.team.badge": "Ekibimiz",
+  "about.team.title": "ScaleVestX Ekibi",
+  "about.team.subtitle": "Karar altyapısını inşa eden deneyimli ve tutkulu ekip",
+  "about.team.comingSoon": "Yakında",
+
+  "about.team.members.omer.role": "Kurucu & CEO",
+  "about.team.members.anil.role": "Kurucu & CTO",
+  "about.team.members.yelda.role": "Finans Uzmanı",
+
+  "about.stats.items.1.value": "2025",
+  "about.stats.items.1.label": "Kuruluş Yılı",
+  "about.stats.items.2.value": "Private Beta",
+  "about.stats.items.2.label": "Platform Durumu",
+  "about.stats.items.3.value": "Pilot Onboarding",
+  "about.stats.items.3.label": "Kullanıcı Alımı",
+  "about.stats.items.4.value": "Decision Engine v1",
+  "about.stats.items.4.label": "Çekirdek Motor",
+
+  "investor": {
+    "profileSettings": {
+      "title": "Profil & Ayarlar",
+      "desc": "MatchScore için tercihlerinizi yapılandırın.",
+      "tabs": {
+        "profile": "Profil",
+        "profileDesc": "Sektör, aşama, geo, ticket, lisans",
+        "security": "Hesap & Güvenlik",
+        "securityDesc": "Şifre, oturumlar, doğrulamalar"
+      },
+      "noteTitle": "Not",
+      "noteBody": "Bu alanlar MatchScore’u besler. KYC belgeleri ayrı süreçtir (admin onay).",
+      "summary": "Özet",
+      "email": "E-posta",
+      "fullName": "Ad Soyad",
+      "profileScore": "Profil Skoru",
+      "ticket": {
+        "title": "Ticket Size (USD)",
+        "min": "Min",
+        "max": "Max",
+        "note": "Not: Bu değerler tercih aralığıdır, ödeme/işlem platformda yapılmaz."
+      },
+      "fields": {
+        "firmName": "Firma Adı",
+        "geoFocus": "Geo Focus (chip)",
+        "ticketMin": "Ticket Min (USD)",
+        "ticketMax": "Ticket Max (USD)",
+        "mandate": "Yatırım Yetkisi",
+        "aum": "Yönetilen Varlık (AUM)",
+        "thesis": "Yatırım Tezi",
+        "sectors": "Tercih Edilen Sektörler",
+        "stages": "Tercih Edilen Aşamalar",
+        "licenses": "Lisanslar / Regülasyonlar"
+      },
+      "actions": {
+        "close": "Kapat",
+        "save": "Kaydet",
+        "select": "Seçin",
+        "notSelected": "Seçilmedi"
+      },
+      "chipHelp": "Enter ile ekle • Backspace ile son etiketi sil • En fazla 10 öneri",
+      "addCustom": "Ekle"
+    }
+  },
+  "matchscore": {
+    "how": {
+      "eyebrow": "MatchScore™ Karar Standardı",
+      "headlineLine1": "Daha Tutarlı.",
+      "headlineLine2": "Daha Güvenilir.",
+      "subtitle": "Confidence ve integrity ile kalibre edilen deterministik çok faktörlü skor mantığı.",
+      "cards": {
+        "0": {
+          "title": "Deterministik Karar",
+          "desc": "Aynı veri seti, aynı karar standardı içinde değerlendirilir."
+        },
+        "1": {
+          "title": "Risk Duyarlılığı",
+          "desc": "Çıktı yalnızca potansiyeli değil, risk yoğunluğunu da dikkate alır."
+        },
+        "2": {
+          "title": "Confidence Katmanı",
+          "desc": "Sonuç, güven seviyesiyle birlikte okunabilir bir yapı sunar."
+        },
+        "3": {
+          "title": "Açıklanabilir Çıktı",
+          "desc": "Kararı etkileyen ana unsurlar görünür ve anlaşılır kalır."
+        }
+      },
+      "footer": {
+        "0": "Ölçülebilir karar standardı",
+        "1": "Yatırım mantığıyla uyumlu yapı",
+        "2": "Confidence ile desteklenen çıktı"
+      },
+      "cta": "Şimdi MatchScore'unu Hesapla"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+
+[functions.process-startup-document]
+enabled = true
+verify_jwt = true
+import_map = "./functions/process-startup-document/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/process-startup-document/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/process-startup-document/*.html" ]
+
+[functions.compute-startup-readiness]
+enabled = true
+verify_jwt = false 
+import_map = "./functions/compute-startup-readiness/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/compute-startup-readiness/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/compute-startup-readiness/*.html" ]
+
+[functions.career-application-review-notify]
+enabled = true
+verify_jwt = true
+import_map = "./functions/career-application-review-notify/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/career-application-review-notify/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/career-application-review-notify/*.html" ]

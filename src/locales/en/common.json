@@ -1,0 +1,402 @@
+{
+  "nav.about": "About",
+  "nav.features": "Features",
+  "nav.how": "How it works",
+  "nav.consultants": "Advisors",
+  "nav.pricing": "Pricing",
+  "nav.matchscore": "MatchScore™",
+  "nav.career": "Career",
+  "nav.blog": "Blog",
+  "nav.campus": "Campus Ambassador",
+
+  "auth.login": "Log in",
+  "auth.register": "Register",
+
+  "home.hero.badge": "Deterministic & Explainable Decision Infrastructure",
+  "home.hero.titlePrefix": "Engineering",
+  "home.hero.titleEmphasis": "Investment Decisions",
+  "home.hero.titleSuffix": "with Trustworthy Signals",
+  "home.hero.subtitle": "ScaleVestX redefines founder–investor matching through multi-factor deterministic scoring, risk calibration, and investor-visible confidence. Decisions, engineered—measurable and auditable.",
+  "home.hero.ctaPrimary": "Explore the Infrastructure",
+  "home.hero.ctaSecondary": "See How It Works",
+  "home.hero.roleEntrepreneur": "Continue as Founder",
+  "home.hero.roleInvestor": "Continue as Investor",
+  "home.hero.statUsers": "Active Users",
+  "home.hero.statMatches": "Matches",
+  "home.hero.statFunding": "Dealflow Volume",
+  "home.hero.imageAlt": "ScaleVestX - Founder and Investor Collaboration",
+
+  "home.hero.stats.1.value": "2026",
+  "home.hero.stats.1.label": "Founded",
+  "home.hero.stats.2.value": "Private Beta",
+  "home.hero.stats.2.label": "Platform Status",
+  "home.hero.stats.3.value": "Pilot Onboarding",
+  "home.hero.stats.3.label": "User Onboarding",
+  "home.hero.stats.4.value": "Decision Engine v1",
+  "home.hero.stats.4.label": "Core Engine",
+
+  "home.about.headerTitle": "A New Standard for Investment Decisions",
+  "home.about.headerSubtitle": "Beyond matching: deterministic scoring, risk calibration, and investor-visible confidence—built as trust and signal infrastructure.",
+
+  "home.about.stats.founders": "Platform Status",
+  "home.about.stats.investors": "Access Model",
+  "home.about.stats.funding": "Dealflow Status",
+  "home.about.stats.success": "Version",
+
+  "home.about.storyTitle": "Our Story",
+  "home.about.storyP1": "Founded in 2025, ScaleVestX was built to solve a core challenge in the investment ecosystem: enabling reliable signals for the right match.",
+  "home.about.storyP2": "Traditional fundraising often relies on intuition and fragmented information. ScaleVestX introduces a multi-factor deterministic model calibrated by risk and integrity—making decisions data-driven.",
+  "home.about.storyP3": "Today, ScaleVestX positions itself as a transparent and auditable decision engine for the investment ecosystem.",
+
+  "home.about.imageAlt": "Team collaboration",
+
+  "home.about.missionTitle": "Our Mission",
+  "home.about.missionBody": "Improve investment decision quality by enabling fair, transparent, and data-driven matching between founders and investors. Support decisions with deterministic logic, risk visibility, and explainable scoring.",
+
+  "home.about.visionTitle": "Our Vision",
+  "home.about.visionBody": "Become the reference trust and signal infrastructure in the global investment ecosystem—transforming investment processes into measurable, consistent, and auditable systems.",
+
+  "home.about.valuesTitle": "Our Values",
+  "home.about.valuesSubtitle": "Core principles that guide how we build the platform and grow the ecosystem.",
+
+  "home.about.values.match.title": "Deterministic Logic",
+  "home.about.values.match.desc": "Same input, same output. No black box.",
+
+  "home.about.values.trust.title": "Transparent Trust",
+  "home.about.values.trust.desc": "A risk layer and investor-visible confidence.",
+
+  "home.about.values.speed.title": "Signal over Noise",
+  "home.about.values.speed.desc": "Prioritizing measurable investment signals.",
+
+  "home.about.values.community.title": "Fair Access",
+  "home.about.values.community.desc": "A data-driven, equitable matching model.",
+
+  "home.features.title": "Platform Features",
+  "home.features.subtitle": "More than matching: data, risk, and calibrated trust.",
+
+  "home.features.items.ai.title": "Multi-Factor Scoring Model",
+  "home.features.items.ai.desc": "MatchScore™ produces a deterministic core score built on R,T,S,F,A,D components.",
+
+  "home.features.items.targeted.title": "Risk Calibration",
+  "home.features.items.targeted.desc": "Scores are balanced through risk and consistency layers (RiskGate).",
+
+  "home.features.items.secure.title": "Auditable Logic",
+  "home.features.items.secure.desc": "Not a black box—transparent and traceable decision structure.",
+
+  "home.features.items.fast.title": "Investor-Visible Confidence",
+  "home.features.items.fast.desc": "Every decision output includes a confidence layer.",
+
+  "home.features.items.network.title": "Signal-Based Ranking",
+  "home.features.items.network.desc": "Ranking powered by MatchScore + Heat + a risk layer.",
+
+  "home.features.items.insights.title": "Data-Driven Insights",
+  "home.features.items.insights.desc": "Summaries, signals, and reports that support investment evaluation.",
+
+  "home.how.title": "How It Works",
+  "home.how.subtitle": "Meet the right startup or investor in 4 simple steps",
+
+  "home.how.steps.1.title": "Create an Account",
+  "home.how.steps.1.desc": "Build your founder or investor profile and share key details.",
+
+  "home.how.steps.2.title": "Score & Risk Analysis",
+  "home.how.steps.2.desc": "Profile signals are evaluated through a multi-factor model with risk calibration and a confidence layer.",
+
+  "home.how.steps.3.title": "Connect",
+  "home.how.steps.3.desc": "Reach out to relevant profiles and send meeting requests.",
+
+  "home.how.steps.4.title": "Move Forward",
+  "home.how.steps.4.desc": "Start conversations and run the process in a structured way.",
+
+  "home.advisors.badge": "Expert Advisors",
+  "home.advisors.title": "Get Support from Experienced Advisors",
+  "home.advisors.subtitle": "Work with experts to accelerate your startup or investment process.",
+  "home.advisors.premium": "Premium",
+  "home.advisors.verified": "Verified",
+  "home.advisors.experienceSuffix": "experience",
+  "home.advisors.expertiseLabel": "Expertise:",
+  "home.advisors.perHour": "per hour",
+  "home.advisors.viewProfile": "View Profile",
+  "home.advisors.becomeAdvisor": "Become an Advisor",
+
+  "home.testimonials.title": "Outcomes & Feedback",
+  "home.testimonials.subtitle": "We continuously improve the model through pilot usage and feedback.",
+  "home.testimonials.imageAlt": "ScaleVestX - Professional team collaboration",
+  "home.testimonials.highlightTitle": "Focused on Signal Quality",
+  "home.testimonials.highlightBody": "Our priority is increasing decision quality through transparent, explainable, and auditable signals. We learn from pilots and iterate continuously.",
+  "home.testimonials.metric1": "Satisfaction",
+  "home.testimonials.metric2": "Match Speed",
+
+  "home.cta.title": "Start Today",
+  "home.cta.subtitle": "Join ScaleVestX and manage matches with data, risk, and confidence layers.",
+  "home.cta.emailPlaceholder": "Your email address",
+  "home.cta.button": "Start Free",
+  "home.cta.footnote": "• Private Beta • Cancel anytime",
+
+  "footer.brand.tagline": "Investment Signal & Trust Infrastructure",
+
+  "footer.platform.title": "Platform",
+  "footer.platform.features": "Features",
+  "footer.platform.how": "How it works",
+  "footer.platform.advisors": "Advisors",
+  "footer.platform.pricing": "Pricing",
+  "footer.platform.becomeAdvisor": "Become an Advisor",
+
+  "footer.company.title": "Company",
+  "footer.company.team": "Team",
+  "footer.company.career": "Career",
+  "footer.company.campus": "Campus Ambassador",
+  "footer.company.blog": "Blog",
+  "footer.company.press": "Press Kit",
+
+  "footer.contact.title": "Contact",
+  "footer.contact.email": "info@scalevestx.com",
+  "footer.contact.phone": "+90 541 519 27 21",
+  "footer.contact.location": "Bogazliyan, Yozgat, Türkiye",
+
+  "footer.bottom.copyright": "© {{year}} ScaleVestX. All rights reserved.",
+  "footer.bottom.privacy": "Privacy Policy",
+  "footer.bottom.terms": "Terms of Service",
+  "footer.bottom.cookies": "Cookie Policy",
+
+  "pricing.badgeHeader": "ScaleVestX Pricing",
+  "pricing.title": "Choose the Plan That Fits You",
+  "pricing.subtitle": "Flexible pricing options designed for your needs",
+
+  "pricing.pills.transparent": "Transparent",
+  "pricing.pills.secure": "Secure",
+  "pricing.pills.xai": "XAI-powered",
+
+  "pricing.audience.entrepreneurs": "Founders",
+  "pricing.audience.investors": "Investors",
+  "pricing.audience.advisors": "Advisors",
+
+  "pricing.billing.monthly": "Monthly",
+  "pricing.billing.yearly": "Yearly",
+  "pricing.save20": "SAVE 20%",
+  "pricing.discount.twoMonthsFree": "2 Months Free",
+
+  "pricing.period.month": "mo",
+  "pricing.period.year": "yr",
+
+  "pricing.custom": "Custom",
+  "pricing.customPrice": "Custom Pricing",
+
+  "pricing.popular": "Most Popular",
+
+  "pricing.badge.priority": "Priority",
+  "pricing.badge.standard": "Standard",
+  "pricing.badge.secure": "Secure Payment",
+  "pricing.badge.cancel": "Cancel anytime",
+
+  "pricing.cta.startFree": "Start Free",
+  "pricing.cta.startNow": "Start Now",
+  "pricing.cta.contact": "Contact Us",
+
+  "pricing.entrepreneur.plans.starter.name": "Starter",
+  "pricing.entrepreneur.plans.starter.desc": "Ideal to explore the platform",
+  "pricing.entrepreneur.plans.growth.name": "Growth",
+  "pricing.entrepreneur.plans.growth.desc": "For active founders",
+  "pricing.entrepreneur.plans.enterprise.name": "Enterprise",
+  "pricing.entrepreneur.plans.enterprise.desc": "For larger teams",
+
+  "pricing.investor.plans.discovery.name": "Discovery",
+  "pricing.investor.plans.discovery.desc": "Entry level for investors",
+  "pricing.investor.plans.pro.name": "Professional",
+  "pricing.investor.plans.pro.desc": "For active investors",
+  "pricing.investor.plans.fund.name": "Fund/VC",
+  "pricing.investor.plans.fund.desc": "For investment funds",
+
+  "pricing.advisor.plans.starter.name": "Starter",
+  "pricing.advisor.plans.starter.desc": "For onboarding and essential usage",
+  "pricing.advisor.plans.expert.name": "Expert",
+  "pricing.advisor.plans.expert.desc": "Advanced operations plan for active advisors",
+  "pricing.advisor.plans.spotlight.name": "Spotlight",
+  "pricing.advisor.plans.spotlight.desc": "For advisors who want homepage visibility and featured placement",
+
+  "pricing.features.e.matches5": "View 5 matches",
+  "pricing.features.e.basicProfile": "Create a basic profile",
+  "pricing.features.e.communityAccess": "Access community forums",
+  "pricing.features.e.emailSupport": "Email support",
+  "pricing.features.e.unlimitedMatches": "Unlimited match viewing",
+  "pricing.features.e.advancedProfile": "Advanced profile customization",
+  "pricing.features.e.priorityMatching": "Priority matching",
+  "pricing.features.e.pitchDeckUpload": "Pitch deck upload",
+  "pricing.features.e.videoCalls": "Video call integration",
+  "pricing.features.e.analytics": "Advanced analytics",
+  "pricing.features.e.prioritySupport": "24/7 priority support",
+  "pricing.features.e.allGrowth": "All Growth features",
+  "pricing.features.e.multiUser": "Multi-user management",
+  "pricing.features.e.customMatching": "Custom matching algorithm",
+  "pricing.features.e.accountManager": "Dedicated account manager",
+  "pricing.features.e.customIntegrations": "Custom integrations",
+  "pricing.features.e.trainingConsulting": "Training & consulting",
+  "pricing.features.e.sla": "SLA guarantee",
+
+  "pricing.features.i.startups10": "View 10 startups",
+  "pricing.features.i.basicFiltering": "Basic filtering",
+  "pricing.features.i.communityAccess": "Community access",
+  "pricing.features.i.emailSupport": "Email support",
+  "pricing.features.i.unlimitedAccess": "Unlimited startup access",
+  "pricing.features.i.advancedSearch": "Advanced filtering & search",
+  "pricing.features.i.aiRecommendations": "AI-powered recommendations",
+  "pricing.features.i.startupAnalytics": "Detailed startup analytics",
+  "pricing.features.i.pitchAndFinancials": "Access pitch decks & financials",
+  "pricing.features.i.portfolioTools": "Portfolio management tools",
+  "pricing.features.i.videoCalls": "Video call integration",
+  "pricing.features.i.prioritySupport": "24/7 priority support",
+  "pricing.features.i.allPro": "All Professional features",
+  "pricing.features.i.multiInvestor": "Multi-investor accounts",
+  "pricing.features.i.dealflow": "Deal flow management",
+  "pricing.features.i.reports": "Custom reports & insights",
+  "pricing.features.i.apiAccess": "API access",
+  "pricing.features.i.accountManager": "Dedicated account manager",
+  "pricing.features.i.dueDiligence": "Due diligence tools",
+  "pricing.features.i.sla": "SLA guarantee",
+  "pricing.features.a.basicDashboard": "Basic advisor dashboard",
+  "pricing.features.a.clientTracking": "Client tracking",
+  "pricing.features.a.projectTracking": "Project tracking",
+  "pricing.features.a.basicMessaging": "Basic messaging",
+  "pricing.features.a.basicProfile": "Basic profile visibility",
+  "pricing.features.a.allStarter": "All Starter features",
+  "pricing.features.a.advancedDashboard": "Advanced advisor dashboard",
+  "pricing.features.a.analytics": "Detailed analytics and performance view",
+  "pricing.features.a.unlimitedClients": "10 client records",
+  "pricing.features.a.unlimitedProjects": "10 project management",
+  "pricing.features.a.prioritySupport": "Priority support",
+  "pricing.features.a.allExpert": "All Expert features",
+  "pricing.features.a.homeListing": "Homepage advisor listing visibility",
+  "pricing.features.a.featuredBadge": "Spotlight advisor badge",
+  "pricing.features.a.priorityPlacement": "Priority placement / featured visibility",
+  "pricing.features.a.profileBoost": "Profile visibility boost",
+  "pricing.features.a.premiumSupport": "Premium priority support",
+
+  "pricing.faq.title": "Frequently Asked Questions",
+  "pricing.faq.q1.title": "How long is the free plan available?",
+  "pricing.faq.q1.body": "Our free plan is available during Private Beta. You can upgrade to a paid plan at any time.",
+  "pricing.faq.q2.title": "Can I change my plan?",
+  "pricing.faq.q2.body": "Yes. You can upgrade or downgrade at any time. Changes take effect immediately.",
+  "pricing.faq.q3.title": "What is your cancellation policy?",
+  "pricing.faq.q3.body": "You can cancel anytime. Your access continues until the end of the current billing period.",
+
+  "about.hero.title": "About ScaleVestX",
+  "about.hero.subtitle": "Redefining investment decisions with data and trust",
+
+  "about.mvv.mission.title": "Our Mission",
+  "about.mvv.mission.body": "Improve investment decision quality by enabling fair, transparent, and data-driven matching between founders and investors.",
+
+  "about.mvv.vision.title": "Our Vision",
+  "about.mvv.vision.body": "Become the reference trust and signal infrastructure in the global investment ecosystem—turning investment processes into measurable, consistent, and auditable systems.",
+
+  "about.mvv.values.title": "Our Values",
+  "about.mvv.values.body": "Transparency, trust, fairness, innovation, and continuous improvement. We focus on decision quality.",
+
+  "about.how.title": "How We Work",
+  "about.how.imageAlt": "ScaleVestX - Startup Pitch Presentation",
+
+  "about.how.items.1.title": "Data Infrastructure",
+  "about.how.items.1.desc": "We produce measurable decision outputs using multi-factor signals and deterministic logic.",
+
+  "about.how.items.2.title": "Explainability (XAI)",
+  "about.how.items.2.desc": "Scores are presented transparently with reasons and component breakdowns.",
+
+  "about.how.items.3.title": "Risk & Confidence Calibration",
+  "about.how.items.3.desc": "We balance outputs with a risk layer and a confidence level.",
+
+  "about.how.items.4.title": "Continuous Improvement",
+  "about.how.items.4.desc": "We learn from feedback and improve the system continuously.",
+
+  "about.team.badge": "Our Team",
+  "about.team.title": "The ScaleVestX Team",
+  "about.team.subtitle": "An experienced and passionate team building decision infrastructure",
+  "about.team.comingSoon": "Coming soon",
+
+  "about.team.members.omer.role": "Founder & CEO",
+  "about.team.members.anil.role": "Founder & CTO",
+  "about.team.members.yelda.role": "Finance Specialist",
+
+  "about.stats.items.1.value": "2025",
+  "about.stats.items.1.label": "Founded",
+  "about.stats.items.2.value": "Private Beta",
+  "about.stats.items.2.label": "Platform Status",
+  "about.stats.items.3.value": "Pilot Onboarding",
+  "about.stats.items.3.label": "User Onboarding",
+  "about.stats.items.4.value": "Decision Engine v1",
+  "about.stats.items.4.label": "Core Engine",
+
+  "investor": {
+    "profileSettings": {
+      "title": "Profile & Settings",
+      "desc": "Configure preferences used by MatchScore.",
+      "tabs": {
+        "profile": "Profile",
+        "profileDesc": "Sector, stage, geo, ticket, licenses",
+        "security": "Account & Security",
+        "securityDesc": "Password, sessions, verifications"
+      },
+      "noteTitle": "Note",
+      "noteBody": "These fields feed MatchScore. KYC documents are a separate process (admin approval).",
+      "summary": "Summary",
+      "email": "Email",
+      "fullName": "Full Name",
+      "profileScore": "Profile Score",
+      "ticket": {
+        "title": "Ticket Size (USD)",
+        "min": "Min",
+        "max": "Max",
+        "note": "Note: These are preference ranges. Payments/transactions are not handled on-platform."
+      },
+      "fields": {
+        "firmName": "Firm Name",
+        "geoFocus": "Geo Focus (chips)",
+        "ticketMin": "Ticket Min (USD)",
+        "ticketMax": "Ticket Max (USD)",
+        "mandate": "Investment Mandate",
+        "aum": "AUM Band",
+        "thesis": "Investment Thesis",
+        "sectors": "Preferred Sectors",
+        "stages": "Preferred Stages",
+        "licenses": "Licenses / Regulations"
+      },
+      "actions": {
+        "close": "Close",
+        "save": "Save",
+        "select": "Select",
+        "notSelected": "Not selected"
+      },
+      "chipHelp": "Enter to add • Backspace to remove last chip • Up to 10 suggestions",
+      "addCustom": "Add"
+    }
+  },
+  "matchscore": {
+    "how": {
+      "eyebrow": "MatchScore™ Decision Standard",
+      "headlineLine1": "More Consistent.",
+      "headlineLine2": "More Reliable.",
+      "subtitle": "A deterministic multi-factor scoring logic calibrated through confidence and integrity.",
+      "cards": {
+        "0": {
+          "title": "Deterministic Decision",
+          "desc": "The same dataset is evaluated within the same decision standard."
+        },
+        "1": {
+          "title": "Risk Sensitivity",
+          "desc": "The output considers not only potential, but also the intensity of risk."
+        },
+        "2": {
+          "title": "Confidence Layer",
+          "desc": "The result is presented in a readable structure together with its confidence level."
+        },
+        "3": {
+          "title": "Explainable Output",
+          "desc": "The main drivers behind the decision remain visible and understandable."
+        }
+      },
+      "footer": {
+        "0": "Measurable decision standard",
+        "1": "Investment-aligned structure",
+        "2": "Output supported by confidence"
+      },
+      "cta": "Calculate Your MatchScore Now"
+    }
+  }
+}
